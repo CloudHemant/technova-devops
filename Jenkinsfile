@@ -2,11 +2,6 @@ pipeline {
     agent any
 
     stages {
-        stage('Clone Repository') {
-            steps {
-                git 'https://github.com/teeshakhattar/technova-devops.git'
-            }
-        }
 
         stage('Build Docker Image') {
             steps {
